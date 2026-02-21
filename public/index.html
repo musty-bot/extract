@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Musty's WhatsApp Status Viewer</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+</head>
+<body>
+    <!-- Rotating "MUSTY" on all corners -->
+    <div class="rotating-text top-left">MUSTY</div>
+    <div class="rotating-text top-right">MUSTY</div>
+    <div class="rotating-text bottom-left">MUSTY</div>
+    <div class="rotating-text bottom-right">MUSTY</div>
+    
+    <!-- Main container -->
+    <div class="container">
+        <div class="card">
+            <h1>✨ MUSTY'S STATUS VIEWER ✨</h1>
+            <p class="subtitle">Advanced WhatsApp Status Auto-Viewer</p>
+            
+            <!-- QR Code Container -->
+            <div class="qr-container" id="qrContainer">
+                <div class="qr-placeholder" id="qrPlaceholder">
+                    <div class="loader"></div>
+                    <p>Waiting for QR code...</p>
+                </div>
+                <img id="qrImage" class="qr-image hidden" alt="QR Code">
+            </div>
+            
+            <!-- Status Indicator -->
+            <div class="status-indicator" id="statusIndicator">
+                <div class="status-dot pending"></div>
+                <span id="statusText">Initializing...</span>
+            </div>
+            
+            <!-- Stats Card -->
+            <div class="stats-card">
+                <div class="stat-item">
+                    <div class="stat-label">Statuses Viewed</div>
+                    <div class="stat-value" id="viewCount">0</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-label">Bot Status</div>
+                    <div class="stat-value" id="botStatus">Offline</div>
+                </div>
+            </div>
+            
+            <!-- Instructions -->
+            <div class="instructions">
+                <p>📱 <strong>Step 1:</strong> Open WhatsApp on your phone</p>
+                <p>🔗 <strong>Step 2:</strong> Tap Menu (3 dots) > Linked Devices</p>
+                <p>📸 <strong>Step 3:</strong> Scan this QR code</p>
+            </div>
+            
+            <!-- Footer -->
+            <div class="footer">
+                <p>Made with ❤️ by Musty | Auto-views status 24/7</p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
